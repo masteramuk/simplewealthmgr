@@ -2,6 +2,7 @@ const Payroll = {
     ensureData() {
         if (!Array.isArray(Store.data.payrollSections) || !Store.data.payrollSections.length) {
             Store.data.payrollSections = this.createDefaultSections(Store.data.cash);
+            return;
         }
         const existingById = Store.data.payrollSections.reduce((acc, section) => {
             acc[section.id] = section;
@@ -9,24 +10,23 @@ const Payroll = {
         }, {});
 
         const configuredSections = AppConfig.payrollSections.map((template) => {
-            const existing = existingById[template.id] || {
-                id: template.id,
-                title: template.title,
-                code: template.code,
-                kind: template.kind,
-                rows: template.rows.map((name) => ({ name, projection: 0, actual: 0 }))
-            };
+            const existing = existingById[template.id];
+            if (!existing) {
+                return {
+                    id: template.id,
+                    title: template.title,
+                    code: template.code,
+                    kind: template.kind,
+                    rows: template.rows.map((name) => this.normalizeRow(template, { name, projection: 0, actual: 0 }))
+                };
+            }
             const existingRows = Array.isArray(existing.rows) ? existing.rows : [];
-            const existingNames = new Set(existingRows.map((row) => String(row.name || '').toLowerCase()));
-            const missingRows = template.rows
-                .filter((name) => !existingNames.has(String(name).toLowerCase()))
-                .map((name) => ({ name, projection: 0, actual: 0 }));
             return {
                 id: template.id,
                 title: template.title,
                 code: template.code,
                 kind: template.kind,
-                rows: existingRows.concat(missingRows).map((row) => this.normalizeRow(template, row))
+                rows: existingRows.map((row) => this.normalizeRow(template, row))
             };
         });
         const customSections = Store.data.payrollSections
@@ -470,7 +470,7 @@ const Payroll = {
 
         const projection = this.getSummary('projection');
         const actual = this.getSummary('actual');
-        const rows = AppConfig.payrollSections
+        const rows = Store.data.payrollSections
             .filter((section) => section.id !== 'income')
             .map((section) => {
                 const projected = projection.sectionTotals[section.id] || 0;
