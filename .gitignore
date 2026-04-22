@@ -1,0 +1,47 @@
+# Private local data
+mydata/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+
+# Dependency folders
+node_modules/
+
+# Build and generated output
+dist/
+build/
+out/
+coverage/
+
+# Archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Local browser/server artifacts
+.cache/
+.parcel-cache/
+.vite/
+
+# Misc generated data exports
+*_export_*.json
+backup-*.json

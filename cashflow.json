@@ -1,0 +1,17 @@
+{
+  "salary": 19000,
+  "bonus": 1200,
+  "tax": 1800,
+  "epf": 2090,
+  "socso": 24.75,
+  "eis": 11.9,
+  "zakat": 350,
+  "hrdc": 0,
+  "employer_rate": 13,
+  "meals": 420,
+  "fuel": 250,
+  "th_self": 0,
+  "th_kids": 0,
+  "bills": 1924,
+  "misc": 780
+}

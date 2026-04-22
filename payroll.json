@@ -1,0 +1,130 @@
+[
+  {
+    "id": "income",
+    "title": "Income",
+    "code": "Income",
+    "kind": "income",
+    "rows": [
+      { "id": "income-primary-salary", "name": "Primary Salary", "projection": 18500, "actual": 19000, "tag": "income", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "income-side-income", "name": "Side Income", "projection": 800, "actual": 1200, "tag": "income", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "income-bonus", "name": "Bonus / Commission", "projection": 0, "actual": 0, "tag": "income", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "income-allowance", "name": "Allowance", "projection": 500, "actual": 500, "tag": "income", "linkType": "", "linkTarget": "", "frequency": "monthly" }
+    ]
+  },
+  {
+    "id": "deductions",
+    "title": "Auto-Deduction",
+    "code": "A",
+    "kind": "outflow",
+    "rows": [
+      { "id": "ded-epf", "name": "EPF / KWSP", "projection": 2035, "actual": 2090, "tag": "saving", "linkType": "asset", "linkTarget": "EPF / KWSP", "frequency": "monthly" },
+      { "id": "ded-tax", "name": "Income Tax / LHDN", "projection": 1750, "actual": 1800, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "ded-zakat", "name": "Zakat", "projection": 350, "actual": 350, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "ded-socso", "name": "SOCSO / PERKESO", "projection": 24.75, "actual": 24.75, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "ded-eis", "name": "EIS", "projection": 11.9, "actual": 11.9, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "ded-tabung-haji", "name": "Tabung Haji", "projection": 200, "actual": 200, "tag": "saving", "linkType": "asset", "linkTarget": "Tabung Haji", "frequency": "monthly" },
+      { "id": "ded-insurance", "name": "Insurance", "projection": 280, "actual": 280, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "ded-coop", "name": "Co-op Deduction", "projection": 100, "actual": 100, "tag": "saving", "linkType": "asset", "linkTarget": "Business Reserve", "frequency": "monthly" }
+    ]
+  },
+  {
+    "id": "bills",
+    "title": "Bills",
+    "code": "B",
+    "kind": "outflow",
+    "rows": [
+      { "id": "bill-electricity", "name": "Electricity", "projection": 280, "actual": 260, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "bill-water", "name": "Water", "projection": 90, "actual": 80, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "bill-internet", "name": "Internet", "projection": 150, "actual": 150, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "bill-mobile", "name": "Mobile Plan", "projection": 90, "actual": 80, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "bill-family-mobile", "name": "Family Mobile Plan", "projection": 170, "actual": 165, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "bill-council", "name": "Council / Assessment", "projection": 120, "actual": 120, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "bill-utilities-reserve", "name": "Utilities Reserve", "projection": 200, "actual": 200, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "bill-ewallet", "name": "E-wallet Top Up", "projection": 250, "actual": 250, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "bill-bank-charges", "name": "Bank Charges", "projection": 25, "actual": 20, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" }
+    ]
+  },
+  {
+    "id": "subscriptions",
+    "title": "Subscriptions",
+    "code": "B2",
+    "kind": "outflow",
+    "rows": [
+      { "id": "sub-cloud-storage", "name": "Cloud Storage", "projection": 99.99, "actual": 99.99, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "yearly" },
+      { "id": "sub-ai-tools", "name": "AI Tools", "projection": 180, "actual": 180, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "sub-streaming", "name": "Streaming", "projection": 55, "actual": 55, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "sub-music", "name": "Music", "projection": 15, "actual": 15, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "sub-productivity", "name": "Productivity Suite", "projection": 42, "actual": 42, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" }
+    ]
+  },
+  {
+    "id": "loans",
+    "title": "Loan",
+    "code": "C",
+    "kind": "outflow",
+    "rows": [
+      { "id": "loan-home", "name": "Home Financing", "projection": 1900, "actual": 1900, "tag": "financing", "linkType": "liability", "linkTarget": "Home Financing", "frequency": "monthly" },
+      { "id": "loan-vehicle", "name": "Vehicle Financing", "projection": 430, "actual": 430, "tag": "financing", "linkType": "liability", "linkTarget": "Vehicle Financing", "frequency": "monthly" },
+      { "id": "loan-personal", "name": "Personal Financing", "projection": 520, "actual": 520, "tag": "financing", "linkType": "liability", "linkTarget": "Personal Financing", "frequency": "monthly" },
+      { "id": "loan-credit-card", "name": "Credit Card Payment", "projection": 650, "actual": 650, "tag": "financing", "linkType": "liability", "linkTarget": "Credit Card", "frequency": "monthly" }
+    ]
+  },
+  {
+    "id": "contributions",
+    "title": "Giving & Family Support",
+    "code": "D",
+    "kind": "outflow",
+    "rows": [
+      { "id": "give-parent", "name": "Parent Support", "projection": 600, "actual": 600, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "give-household", "name": "Household Support", "projection": 1200, "actual": 1200, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "give-community", "name": "Community Fund", "projection": 80, "actual": 80, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "give-charity", "name": "Charity", "projection": 150, "actual": 150, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "give-education", "name": "Education Savings", "projection": 200, "actual": 200, "tag": "saving", "linkType": "asset", "linkTarget": "ASB / ASN", "frequency": "monthly" },
+      { "id": "give-emergency", "name": "Emergency Giving", "projection": 50, "actual": 50, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" }
+    ]
+  },
+  {
+    "id": "investments",
+    "title": "Investments",
+    "code": "E",
+    "kind": "outflow",
+    "rows": [
+      { "id": "inv-asb", "name": "ASB / ASN", "projection": 300, "actual": 300, "tag": "investment", "linkType": "asset", "linkTarget": "ASB / ASN", "frequency": "monthly" },
+      { "id": "inv-unit-trust", "name": "Unit Trust", "projection": 250, "actual": 300, "tag": "investment", "linkType": "asset", "linkTarget": "Unit Trust Portfolio", "frequency": "monthly" },
+      { "id": "inv-gold", "name": "Gold", "projection": 150, "actual": 150, "tag": "investment", "linkType": "asset", "linkTarget": "Gold Holdings", "frequency": "monthly" },
+      { "id": "inv-brokerage", "name": "Brokerage Account", "projection": 300, "actual": 250, "tag": "investment", "linkType": "asset", "linkTarget": "Unit Trust Portfolio", "frequency": "monthly" },
+      { "id": "inv-robo", "name": "Robo Advisor", "projection": 150, "actual": 150, "tag": "investment", "linkType": "asset", "linkTarget": "Money Market Fund", "frequency": "monthly" },
+      { "id": "inv-business", "name": "Business Investment", "projection": 100, "actual": 100, "tag": "investment", "linkType": "asset", "linkTarget": "Business Reserve", "frequency": "monthly" }
+    ]
+  },
+  {
+    "id": "expenses",
+    "title": "Expenses",
+    "code": "F",
+    "kind": "outflow",
+    "rows": [
+      { "id": "exp-groceries", "name": "Groceries", "projection": 900, "actual": 880, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "exp-transport", "name": "Fuel / Transport", "projection": 350, "actual": 420, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "exp-home", "name": "Home Maintenance", "projection": 500, "actual": 450, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "exp-education", "name": "Children / Education", "projection": 400, "actual": 380, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "exp-medical", "name": "Medical", "projection": 200, "actual": 150, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "exp-dining", "name": "Dining", "projection": 420, "actual": 420, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "exp-personal", "name": "Personal", "projection": 700, "actual": 780, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "exp-others", "name": "Others", "projection": 450, "actual": 420, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" }
+    ]
+  },
+  {
+    "id": "other",
+    "title": "Others (Not Budgeted)",
+    "code": "G",
+    "kind": "outflow",
+    "rows": [
+      { "id": "other-unplanned", "name": "Unplanned Purchase", "projection": 0, "actual": 155, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "other-device", "name": "Device / Equipment", "projection": 0, "actual": 300, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "other-gifts", "name": "Gifts", "projection": 0, "actual": 120, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "other-travel", "name": "Travel", "projection": 0, "actual": 0, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "other-festive", "name": "Festive Budget", "projection": 0, "actual": 0, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" },
+      { "id": "other-misc", "name": "Miscellaneous", "projection": 0, "actual": 90, "tag": "expense", "linkType": "", "linkTarget": "", "frequency": "monthly" }
+    ]
+  }
+]

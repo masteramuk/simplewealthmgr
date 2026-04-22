@@ -1,0 +1,10 @@
+{
+  "currentAge": 38,
+  "retirementAge": 55,
+  "expectedGrowth": 5.5,
+  "projectionYears": 15,
+  "newLoanCommitment": 0,
+  "lifeExpectancy": 85,
+  "retirementMonthlySpend": 7500,
+  "retirementMode": "spend"
+}

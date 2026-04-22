@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Home Financing",
+    "category": "Housing Loan",
+    "amount": 286000,
+    "interest": 4.35,
+    "repayment": 1900
+  },
+  {
+    "name": "Vehicle Financing",
+    "category": "Car Loan",
+    "amount": 24500,
+    "interest": 2.85,
+    "repayment": 430
+  },
+  {
+    "name": "Credit Card",
+    "category": "Credit Card",
+    "amount": 4200,
+    "interest": 18,
+    "repayment": 650
+  },
+  {
+    "name": "Personal Financing",
+    "category": "Personal Loan",
+    "amount": 18500,
+    "interest": 6.2,
+    "repayment": 520
+  },
+  {
+    "name": "Education Loan",
+    "category": "Education Loan (PTPTN)",
+    "amount": 9600,
+    "interest": 1,
+    "repayment": 150
+  }
+]

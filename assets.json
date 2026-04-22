@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Emergency Fund",
+    "category": "Bank Savings",
+    "amount": 18500,
+    "yield": 2.1
+  },
+  {
+    "name": "Operating Account",
+    "category": "Bank Savings",
+    "amount": 6200,
+    "yield": 0.25
+  },
+  {
+    "name": "Tabung Haji",
+    "category": "Tabung Haji",
+    "amount": 26500,
+    "yield": 3.1
+  },
+  {
+    "name": "ASB / ASN",
+    "category": "ASB / ASN",
+    "amount": 84500,
+    "yield": 5.25
+  },
+  {
+    "name": "EPF / KWSP",
+    "category": "EPF / KWSP",
+    "amount": 382000,
+    "yield": 5.5
+  },
+  {
+    "name": "Primary E-wallet",
+    "category": "E-wallet",
+    "amount": 850,
+    "yield": 0
+  },
+  {
+    "name": "Secondary E-wallet",
+    "category": "E-wallet",
+    "amount": 420,
+    "yield": 0
+  },
+  {
+    "name": "Money Market Fund",
+    "category": "Investment (Stocks/UT)",
+    "amount": 9200,
+    "yield": 4
+  },
+  {
+    "name": "Unit Trust Portfolio",
+    "category": "Investment (Stocks/UT)",
+    "amount": 12800,
+    "yield": 6.2
+  },
+  {
+    "name": "Gold Holdings",
+    "category": "Gold",
+    "amount": 5400,
+    "yield": 3
+  },
+  {
+    "name": "Home Market Value",
+    "category": "Property",
+    "amount": 520000,
+    "yield": 3.2
+  },
+  {
+    "name": "Vehicle Market Value",
+    "category": "Vehicles",
+    "amount": 32000,
+    "yield": -8
+  },
+  {
+    "name": "Business Reserve",
+    "category": "Others",
+    "amount": 7500,
+    "yield": 2
+  }
+]
